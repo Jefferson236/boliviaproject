@@ -1,0 +1,29 @@
+{
+  "vehicles": [
+    "unmarkedhoe",
+    "addonvehiclename2",
+	"AD_21LEODeclasseVigeroBB",
+	"AD_21LEODeclasseVigeroRB",
+	"AD_21LEOPfisterCometSRBB",
+	"AD_21LEOPfisterCometSRRB",
+	"GL_pitbike",
+	"slgt3leo",
+	"GL_Veyron",
+	"cdcchrg",
+	"cdce34",
+	"21f150cln",
+	"21f150tj"
+  ],
+  "peds": [
+    "addonpedname1",
+    "addonpedname2"
+  ],
+  "weapons": [
+    "addonweaponname1",
+    "addonweaponname2"
+  ],
+  "weapon_components": [
+    "weapon_component_name_1",
+    "weapon_component_name_2"
+  ]
+}

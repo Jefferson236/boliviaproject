@@ -1,0 +1,777 @@
+================================================================
+======== Log Rotated - 9/21/2025, 1:37:51 PM                    
+================================================================
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [28572] FXServer Starting - 9/21/2025, 1:37:52 PM      
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 42 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for es_extended
+[           resources] Started resource es_extended
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for cron
+[           resources] Started resource cron
+[    c-scripting-core] Creating script environments for esx_status
+[           resources] Started resource esx_status
+[    c-scripting-core] Creating script environments for esx_basicneeds
+[           resources] Started resource esx_basicneeds
+[           resources] Started resource esx_chat_theme
+[    c-scripting-core] Creating script environments for esx_context
+[           resources] Started resource esx_context
+[    c-scripting-core] Creating script environments for esx_identity
+[           resources] Started resource esx_identity
+[    c-scripting-core] Creating script environments for esx_loadingscreen
+[           resources] Started resource esx_loadingscreen
+[           resources] Started resource esx_menu_default
+[           resources] Started resource esx_menu_dialog
+[           resources] Started resource esx_menu_list
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for esx_multicharacter
+[           resources] Started resource esx_multicharacter
+[    c-scripting-core] Creating script environments for esx_notify
+[           resources] Started resource esx_notify
+[    c-scripting-core] Creating script environments for esx_progressbar
+[           resources] Started resource esx_progressbar
+[    c-scripting-core] Creating script environments for esx_textui
+[           resources] Started resource esx_textui
+[    c-scripting-core] Creating script environments for rlo_hud
+[           resources] Started resource rlo_hud
+[    c-scripting-core] Creating script environments for vMenu
+[        script:vMenu] Instantiated instance of script vMenuServer.BanManager.
+[        script:vMenu] [vMenu] [WARNING] vMenu is set up to ignore permissions!
+[        script:vMenu] If you did this on purpose then you can ignore this warning.
+[        script:vMenu] If you did not set this on purpose, then you must have made a mistake while setting up vMenu.
+[        script:vMenu] Please read the vMenu documentation (https://docs.vespura.com/vmenu).
+[        script:vMenu] Most likely you are not executing the permissions.cfg (correctly).
+[        script:vMenu] Instantiated instance of script vMenuServer.MainServer.
+[           resources] Started resource vMenu
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[ citizen-server-impl] Couldn't find resource hardcap.
+[ resources:21f150cln] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[ resources:21f150cln] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150cln:] Asset 21f150cln/21f150cln.yft uses 20.6 MiB of virtual memory.
+[resources:21f150cln:] Asset 21f150cln/21f150cln.ytd uses 136.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150cln:] Asset 21f150cln/21f150cln_hi.yft uses 20.6 MiB of virtual memory.
+[           resources] Started resource 21f150cln (5 warnings)
+[  resources:21f150tj] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[  resources:21f150tj] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.yft uses 23.6 MiB of virtual memory.
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150tj:s] Asset 21f150tj/21f150tj_hi.yft uses 23.6 MiB of virtual memory.
+[           resources] Started resource 21f150tj (5 warnings)
+[resources:DVigeroBB:] Asset DVigeroBB/AD_21LEODeclasseVigeroBB.ytd uses 82.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroBB (1 warning)
+[resources:DVigeroRB:] Asset DVigeroRB/AD_21LEODeclasseVigeroRB.ytd uses 60.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroRB (1 warning)
+[resources:GL_Veyron:] Asset GL_Veyron/GL_Veyron.ytd uses 132.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource GL_Veyron (1 warning)
+[           resources] Started resource GL_pitbike
+[resources:PfisterBB:] Asset PfisterBB/AD_21LEOPfisterCometSRBB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterBB (1 warning)
+[resources:PfisterRB:] Asset PfisterRB/AD_21LEOPfisterCometSRRB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterRB (1 warning)
+[resources:cdcchrg:st] Asset cdcchrg/cdcchrg.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource cdcchrg (1 warning)
+[    resources:cdce34] Warning: could not find file `data/vehiclelayouts.meta` (defined in __resource.lua:3)
+[resources:cdce34:str] Asset cdce34/cdce34.ytd uses 48.0 MiB of physical memory.
+[           resources] Started resource cdce34 (2 warnings)
+[  resources:slgt3leo] Warning: could not find client_script `vehicle_names.lua` (defined in fxmanifest.lua:22)
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.yft uses 18.0 MiB of virtual memory.
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.ytd uses 72.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo_hi.yft uses 18.0 MiB of virtual memory.
+[           resources] Started resource slgt3leo (4 warnings)
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe+hi.ytd uses 128.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe.ytd uses 138.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource tahoe (2 warnings)
+[resources:SLBK11_Mis] Warning: could not find client_script `stream/main.lua` (defined in __resource.lua:5)
+[           resources] Started resource SLBK11_MissionRow (1 warning)
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for pickle_consumables-1.0.3
+[resources:pickle_con] Warning: could not find shared_script `modules/**/shared.lua` (defined in fxmanifest.lua:17)
+[           resources] Started resource pickle_consumables-1.0.3 (1 warning)
+[           resources] Started resource nh-context
+[    c-scripting-core] Creating script environments for angelicxs-CivilianJobs
+[           resources] Started resource angelicxs-CivilianJobs
+[    c-scripting-core] Creating script environments for zerio-jobcenter
+[           resources] Started resource zerio-jobcenter
+[                 cmd] No such config file: @vMenu/config/permissions.cfg
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[      script:oxmysql] Unable to establish a connection to the database (ECONNREFUSED)!
+[      script:oxmysql] Error -4078: connect ECONNREFUSED 127.0.0.1:3306
+[      script:oxmysql] See https://github.com/overextended/oxmysql/issues/154 for more information.
+[      script:oxmysql] {
+[      script:oxmysql]   "connectTimeout": 60000,
+[      script:oxmysql]   "trace": false,
+[      script:oxmysql]   "supportBigNumbers": true,
+[      script:oxmysql]   "jsonStrings": true,
+[      script:oxmysql]   "user": "root",
+[      script:oxmysql]   "host": "localhost",
+[      script:oxmysql]   "port": null,
+[      script:oxmysql]   "database": "esxprueba",
+[      script:oxmysql]   "waitForConnections": "true",
+[      script:oxmysql]   "charset": "utf8mb4",
+[      script:oxmysql]   "namedPlaceholders": false,
+[      script:oxmysql]   "flags": [
+[      script:oxmysql]     "CONNECT_WITH_DB"
+[      script:oxmysql]   ]
+[      script:oxmysql] }
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://srjefff-5jgzkz.users.cfx.re/
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [14392] FXServer Starting - 9/21/2025, 1:38:15 PM      
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 42 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for es_extended
+[           resources] Started resource es_extended
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for cron
+[           resources] Started resource cron
+[    c-scripting-core] Creating script environments for esx_status
+[           resources] Started resource esx_status
+[    c-scripting-core] Creating script environments for esx_basicneeds
+[           resources] Started resource esx_basicneeds
+[           resources] Started resource esx_chat_theme
+[    c-scripting-core] Creating script environments for esx_context
+[           resources] Started resource esx_context
+[    c-scripting-core] Creating script environments for esx_identity
+[           resources] Started resource esx_identity
+[    c-scripting-core] Creating script environments for esx_loadingscreen
+[           resources] Started resource esx_loadingscreen
+[           resources] Started resource esx_menu_default
+[           resources] Started resource esx_menu_dialog
+[           resources] Started resource esx_menu_list
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for esx_multicharacter
+[           resources] Started resource esx_multicharacter
+[    c-scripting-core] Creating script environments for esx_notify
+[           resources] Started resource esx_notify
+[    c-scripting-core] Creating script environments for esx_progressbar
+[           resources] Started resource esx_progressbar
+[    c-scripting-core] Creating script environments for esx_textui
+[           resources] Started resource esx_textui
+[    c-scripting-core] Creating script environments for rlo_hud
+[           resources] Started resource rlo_hud
+[    c-scripting-core] Creating script environments for vMenu
+[        script:vMenu] Instantiated instance of script vMenuServer.BanManager.
+[        script:vMenu] [vMenu] [WARNING] vMenu is set up to ignore permissions!
+[        script:vMenu] If you did this on purpose then you can ignore this warning.
+[        script:vMenu] If you did not set this on purpose, then you must have made a mistake while setting up vMenu.
+[        script:vMenu] Please read the vMenu documentation (https://docs.vespura.com/vmenu).
+[        script:vMenu] Most likely you are not executing the permissions.cfg (correctly).
+[        script:vMenu] Instantiated instance of script vMenuServer.MainServer.
+[           resources] Started resource vMenu
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[ citizen-server-impl] Couldn't find resource hardcap.
+[ resources:21f150cln] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[ resources:21f150cln] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150cln:] Asset 21f150cln/21f150cln.yft uses 20.6 MiB of virtual memory.
+[resources:21f150cln:] Asset 21f150cln/21f150cln.ytd uses 136.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150cln:] Asset 21f150cln/21f150cln_hi.yft uses 20.6 MiB of virtual memory.
+[           resources] Started resource 21f150cln (5 warnings)
+[  resources:21f150tj] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[  resources:21f150tj] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.yft uses 23.6 MiB of virtual memory.
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150tj:s] Asset 21f150tj/21f150tj_hi.yft uses 23.6 MiB of virtual memory.
+[           resources] Started resource 21f150tj (5 warnings)
+[resources:DVigeroBB:] Asset DVigeroBB/AD_21LEODeclasseVigeroBB.ytd uses 82.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroBB (1 warning)
+[resources:DVigeroRB:] Asset DVigeroRB/AD_21LEODeclasseVigeroRB.ytd uses 60.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroRB (1 warning)
+[resources:GL_Veyron:] Asset GL_Veyron/GL_Veyron.ytd uses 132.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource GL_Veyron (1 warning)
+[           resources] Started resource GL_pitbike
+[resources:PfisterBB:] Asset PfisterBB/AD_21LEOPfisterCometSRBB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterBB (1 warning)
+[resources:PfisterRB:] Asset PfisterRB/AD_21LEOPfisterCometSRRB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterRB (1 warning)
+[resources:cdcchrg:st] Asset cdcchrg/cdcchrg.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource cdcchrg (1 warning)
+[    resources:cdce34] Warning: could not find file `data/vehiclelayouts.meta` (defined in __resource.lua:3)
+[resources:cdce34:str] Asset cdce34/cdce34.ytd uses 48.0 MiB of physical memory.
+[           resources] Started resource cdce34 (2 warnings)
+[  resources:slgt3leo] Warning: could not find client_script `vehicle_names.lua` (defined in fxmanifest.lua:22)
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.yft uses 18.0 MiB of virtual memory.
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.ytd uses 72.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo_hi.yft uses 18.0 MiB of virtual memory.
+[           resources] Started resource slgt3leo (4 warnings)
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe+hi.ytd uses 128.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe.ytd uses 138.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource tahoe (2 warnings)
+[resources:SLBK11_Mis] Warning: could not find client_script `stream/main.lua` (defined in __resource.lua:5)
+[           resources] Started resource SLBK11_MissionRow (1 warning)
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for pickle_consumables-1.0.3
+[resources:pickle_con] Warning: could not find shared_script `modules/**/shared.lua` (defined in fxmanifest.lua:17)
+[           resources] Started resource pickle_consumables-1.0.3 (1 warning)
+[           resources] Started resource nh-context
+[    c-scripting-core] Creating script environments for angelicxs-CivilianJobs
+[           resources] Started resource angelicxs-CivilianJobs
+[    c-scripting-core] Creating script environments for zerio-jobcenter
+[           resources] Started resource zerio-jobcenter
+[                 cmd] No such config file: @vMenu/config/permissions.cfg
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[      script:oxmysql] [11.8.3-MariaDB] Database server connection established!
+[ script:ox_inventory] [ox_inventory] [INFO] 29 items have been copied from the database.
+[ script:ox_inventory] [ox_inventory] [INFO] You should restart the resource to load the new items.
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [INFO] ESX Legacy 1.13.2 initialized!
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://srjefff-5jgzkz.users.cfx.re/
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] server thread hitch warning: timer interval of 237 milliseconds
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Player "Juan Perino" has connected to the server. ID: 1
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             TXADMIN║ txaReportResources 
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ ensure "ox_inventory"
+[           resources] Stopping resource ox_inventory
+[    c-scripting↩
+║             TXADMIN║ txaReportResources 
+-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 249 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ script:ox_inventory] SCRIPT ERROR: @ox_inventory/modules/items/shared.lua:3: No such export testburger in resource ox_inventory_examples
+[ script:ox_inventory] 
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             TXADMIN║ txaReportResources 
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             TXADMIN║ txaReportResources 
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ refresh 
+[           resources] Scanning resources.
+║             TXADMIN║ txaReportResources 
+[           resources] Found 1 new resources, and refreshed 0/42 resources.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ ensure "esx_licenseshop"
+║             TXADMIN║ txaReportResources 
+[    c-scripting-core] Creating script environments for esx_licenseshop
+[           resources] Started resource esx_licenseshop
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             SrJefff║ refresh 
+║             TXADMIN║ txaReportResources 
+[           resources] Scanning resources.
+[           resources] Found 1 new resources, and refreshed 0/42 resources.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ ensure "esx_license"
+║             TXADMIN║ txaReportResources 
+[    c-scripting-core] Creating script environments for esx_license
+[           resources] Started resource esx_license
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[ script:ox_inventory] SCRIPT ERROR: @ox_lib/imports/require/server.lua:90: @ox_inventory/data/shops.lua:210: '}' expected (to close '{' at line 205) near '{'
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 282 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] SCRIPT ERROR: @ox_inventory/modules/bridge/esx/server.lua:29: attempt to call a nil value (field 'setPlayerInventory')
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 285 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ script:ox_inventory] SCRIPT ERROR: @ox_inventory/modules/inventory/server.lua:442: attempt to perform arithmetic on a nil value (field 'ammo')
+[ script:ox_inventory] > callbackResponse (@ox_lib/imports/callback/server.lua:101)
+[ script:ox_inventory] > handler (@ox_lib/imports/callback/server.lua:122)
+[ script:ox_inventory] 
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+║             SrJefff║ ensure "ox_inventory"
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+║             TXADMIN║ txaReportResources 
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 278 milliseconds
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ script:ox_inventory] SCRIPT ERROR: @ox_inventory/modules/inventory/server.lua:442: attempt to perform arithmetic on a nil value (field 'ammo')
+[ script:ox_inventory] > callbackResponse (@ox_lib/imports/callback/server.lua:101)
+[ script:ox_inventory] > handler (@ox_lib/imports/callback/server.lua:122)
+[ script:ox_inventory] 
+║             SrJefff║ ensure "ox_inventory"
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+║             TXADMIN║ txaReportResources 
+[           resources] Started resource ox_inventory
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ script:ox_inventory] SCRIPT ERROR: @ox_inventory/modules/inventory/server.lua:442: attempt to perform arithmetic on a nil value (field 'ammo')
+[ script:ox_inventory] > callbackResponse (@ox_lib/imports/callback/server.lua:101)
+[ script:ox_inventory] > handler (@ox_lib/imports/callback/server.lua:122)
+[ script:ox_inventory] 
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 254 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved player "Juan Perino"
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             TXADMIN║ txaEvent "serverShuttingDown" "{\"delay\":5000,\"author\":\"SrJefff\",\"message\":\"Server shutting down (admin request).\"}"
+[      script:monitor] [txAdmin] Server shutting down. Kicking all players.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [29912] FXServer Starting - 9/21/2025, 3:23:17 PM      
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 44 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for es_extended
+[           resources] Started resource es_extended
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for cron
+[           resources] Started resource cron
+[    c-scripting-core] Creating script environments for esx_status
+[           resources] Started resource esx_status
+[    c-scripting-core] Creating script environments for esx_basicneeds
+[           resources] Started resource esx_basicneeds
+[           resources] Started resource esx_chat_theme
+[    c-scripting-core] Creating script environments for esx_context
+[           resources] Started resource esx_context
+[    c-scripting-core] Creating script environments for esx_identity
+[           resources] Started resource esx_identity
+[    c-scripting-core] Creating script environments for esx_license
+[           resources] Started resource esx_license
+[    c-scripting-core] Creating script environments for esx_loadingscreen
+[           resources] Started resource esx_loadingscreen
+[           resources] Started resource esx_menu_default
+[           resources] Started resource esx_menu_dialog
+[           resources] Started resource esx_menu_list
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for esx_multicharacter
+[           resources] Started resource esx_multicharacter
+[    c-scripting-core] Creating script environments for esx_notify
+[           resources] Started resource esx_notify
+[    c-scripting-core] Creating script environments for esx_progressbar
+[           resources] Started resource esx_progressbar
+[    c-scripting-core] Creating script environments for esx_textui
+[           resources] Started resource esx_textui
+[    c-scripting-core] Creating script environments for rlo_hud
+[           resources] Started resource rlo_hud
+[    c-scripting-core] Creating script environments for vMenu
+[        script:vMenu] Instantiated instance of script vMenuServer.BanManager.
+[        script:vMenu] [vMenu] [WARNING] vMenu is set up to ignore permissions!
+[        script:vMenu] If you did this on purpose then you can ignore this warning.
+[        script:vMenu] If you did not set this on purpose, then you must have made a mistake while setting up vMenu.
+[        script:vMenu] Please read the vMenu documentation (https://docs.vespura.com/vmenu).
+[        script:vMenu] Most likely you are not executing the permissions.cfg (correctly).
+[        script:vMenu] Instantiated instance of script vMenuServer.MainServer.
+[           resources] Started resource vMenu
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[ citizen-server-impl] Couldn't find resource hardcap.
+[ resources:21f150cln] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[ resources:21f150cln] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150cln:] Asset 21f150cln/21f150cln.yft uses 20.6 MiB of virtual memory.
+[resources:21f150cln:] Asset 21f150cln/21f150cln.ytd uses 136.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150cln:] Asset 21f150cln/21f150cln_hi.yft uses 20.6 MiB of virtual memory.
+[           resources] Started resource 21f150cln (5 warnings)
+[  resources:21f150tj] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[  resources:21f150tj] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.yft uses 23.6 MiB of virtual memory.
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150tj:s] Asset 21f150tj/21f150tj_hi.yft uses 23.6 MiB of virtual memory.
+[           resources] Started resource 21f150tj (5 warnings)
+[resources:DVigeroBB:] Asset DVigeroBB/AD_21LEODeclasseVigeroBB.ytd uses 82.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroBB (1 warning)
+[resources:DVigeroRB:] Asset DVigeroRB/AD_21LEODeclasseVigeroRB.ytd uses 60.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroRB (1 warning)
+[resources:GL_Veyron:] Asset GL_Veyron/GL_Veyron.ytd uses 132.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource GL_Veyron (1 warning)
+[           resources] Started resource GL_pitbike
+[resources:PfisterBB:] Asset PfisterBB/AD_21LEOPfisterCometSRBB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterBB (1 warning)
+[resources:PfisterRB:] Asset PfisterRB/AD_21LEOPfisterCometSRRB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterRB (1 warning)
+[resources:cdcchrg:st] Asset cdcchrg/cdcchrg.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource cdcchrg (1 warning)
+[    resources:cdce34] Warning: could not find file `data/vehiclelayouts.meta` (defined in __resource.lua:3)
+[resources:cdce34:str] Asset cdce34/cdce34.ytd uses 48.0 MiB of physical memory.
+[           resources] Started resource cdce34 (2 warnings)
+[  resources:slgt3leo] Warning: could not find client_script `vehicle_names.lua` (defined in fxmanifest.lua:22)
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.yft uses 18.0 MiB of virtual memory.
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.ytd uses 72.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo_hi.yft uses 18.0 MiB of virtual memory.
+[           resources] Started resource slgt3leo (4 warnings)
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe+hi.ytd uses 128.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe.ytd uses 138.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource tahoe (2 warnings)
+[resources:SLBK11_Mis] Warning: could not find client_script `stream/main.lua` (defined in __resource.lua:5)
+[           resources] Started resource SLBK11_MissionRow (1 warning)
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for pickle_consumables-1.0.3
+[resources:pickle_con] Warning: could not find shared_script `modules/**/shared.lua` (defined in fxmanifest.lua:17)
+[           resources] Started resource pickle_consumables-1.0.3 (1 warning)
+[           resources] Started resource nh-context
+[    c-scripting-core] Creating script environments for angelicxs-CivilianJobs
+[           resources] Started resource angelicxs-CivilianJobs
+[    c-scripting-core] Creating script environments for zerio-jobcenter
+[           resources] Started resource zerio-jobcenter
+[           resources] Started resource banner_anim
+[                 cmd] No such config file: @vMenu/config/permissions.cfg
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[      script:oxmysql] [11.8.3-MariaDB] Database server connection established!
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [INFO] ESX Legacy 1.13.2 initialized!
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://srjefff-5jgzkz.users.cfx.re/
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] server thread hitch warning: timer interval of 211 milliseconds
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Player "Juan Perino" has connected to the server. ID: 1
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             TXADMIN║ ================================================================
+║             TXADMIN║ ======== [23256] FXServer Starting - 9/21/2025, 8:15:57 PM      
+║             TXADMIN║ ================================================================
+[           resources] Scanning resources.
+[           resources] Found 44 resources.
+[          svadhesive] Authenticating server license key...
+[          svadhesive] Server license key authentication succeeded. Welcome!
+[    c-scripting-core] Creating script environments for monitor
+[      script:monitor] [txAdmin] Resource v8.0.1 threads and commands set up. All Ready.
+[           resources] Started resource monitor
+[    c-scripting-core] Creating script environments for oxmysql
+[           resources] Started resource oxmysql
+[    c-scripting-core] Creating script environments for es_extended
+[           resources] Started resource es_extended
+[           resources] Started resource spawnmanager
+[    c-scripting-core] Creating script environments for ox_lib
+[           resources] Started resource ox_lib
+[    c-scripting-core] Creating script environments for cron
+[           resources] Started resource cron
+[    c-scripting-core] Creating script environments for esx_status
+[           resources] Started resource esx_status
+[    c-scripting-core] Creating script environments for esx_basicneeds
+[           resources] Started resource esx_basicneeds
+[           resources] Started resource esx_chat_theme
+[    c-scripting-core] Creating script environments for esx_context
+[           resources] Started resource esx_context
+[    c-scripting-core] Creating script environments for esx_identity
+[           resources] Started resource esx_identity
+[    c-scripting-core] Creating script environments for esx_license
+[           resources] Started resource esx_license
+[    c-scripting-core] Creating script environments for esx_loadingscreen
+[           resources] Started resource esx_loadingscreen
+[           resources] Started resource esx_menu_default
+[           resources] Started resource esx_menu_dialog
+[           resources] Started resource esx_menu_list
+[    c-scripting-core] Creating script environments for illenium-appearance
+[           resources] Started resource illenium-appearance
+[    c-scripting-core] Creating script environments for esx_multicharacter
+[           resources] Started resource esx_multicharacter
+[    c-scripting-core] Creating script environments for esx_notify
+[           resources] Started resource esx_notify
+[    c-scripting-core] Creating script environments for esx_progressbar
+[           resources] Started resource esx_progressbar
+[    c-scripting-core] Creating script environments for esx_textui
+[           resources] Started resource esx_textui
+[    c-scripting-core] Creating script environments for rlo_hud
+[           resources] Started resource rlo_hud
+[    c-scripting-core] Creating script environments for vMenu
+[        script:vMenu] Instantiated instance of script vMenuServer.BanManager.
+[        script:vMenu] [vMenu] [WARNING] vMenu is set up to ignore permissions!
+[        script:vMenu] If you did this on purpose then you can ignore this warning.
+[        script:vMenu] If you did not set this on purpose, then you must have made a mistake while setting up vMenu.
+[        script:vMenu] Please read the vMenu documentation (https://docs.vespura.com/vmenu).
+[        script:vMenu] Most likely you are not executing the permissions.cfg (correctly).
+[        script:vMenu] Instantiated instance of script vMenuServer.MainServer.
+[           resources] Started resource vMenu
+[    c-scripting-core] Creating script environments for chat
+[           resources] Started resource chat
+[ citizen-server-impl] Couldn't find resource hardcap.
+[ resources:21f150cln] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[ resources:21f150cln] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150cln:] Asset 21f150cln/21f150cln.yft uses 20.6 MiB of virtual memory.
+[resources:21f150cln:] Asset 21f150cln/21f150cln.ytd uses 136.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150cln:] Asset 21f150cln/21f150cln_hi.yft uses 20.6 MiB of virtual memory.
+[           resources] Started resource 21f150cln (5 warnings)
+[  resources:21f150tj] Warning: could not find client_script `vehicle_names.lua` (defined in __resource.lua:16)
+[  resources:21f150tj] Warning: could not find file `data/carcols.meta` (defined in __resource.lua:4)
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.yft uses 23.6 MiB of virtual memory.
+[resources:21f150tj:s] Asset 21f150tj/21f150tj.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:21f150tj:s] Asset 21f150tj/21f150tj_hi.yft uses 23.6 MiB of virtual memory.
+[           resources] Started resource 21f150tj (5 warnings)
+[resources:DVigeroBB:] Asset DVigeroBB/AD_21LEODeclasseVigeroBB.ytd uses 82.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroBB (1 warning)
+[resources:DVigeroRB:] Asset DVigeroRB/AD_21LEODeclasseVigeroRB.ytd uses 60.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource DVigeroRB (1 warning)
+[resources:GL_Veyron:] Asset GL_Veyron/GL_Veyron.ytd uses 132.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource GL_Veyron (1 warning)
+[           resources] Started resource GL_pitbike
+[resources:PfisterBB:] Asset PfisterBB/AD_21LEOPfisterCometSRBB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterBB (1 warning)
+[resources:PfisterRB:] Asset PfisterRB/AD_21LEOPfisterCometSRRB.ytd uses 54.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource PfisterRB (1 warning)
+[resources:cdcchrg:st] Asset cdcchrg/cdcchrg.ytd uses 75.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource cdcchrg (1 warning)
+[    resources:cdce34] Warning: could not find file `data/vehiclelayouts.meta` (defined in __resource.lua:3)
+[resources:cdce34:str] Asset cdce34/cdce34.ytd uses 48.0 MiB of physical memory.
+[           resources] Started resource cdce34 (2 warnings)
+[  resources:slgt3leo] Warning: could not find client_script `vehicle_names.lua` (defined in fxmanifest.lua:22)
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.yft uses 18.0 MiB of virtual memory.
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo.ytd uses 72.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:slgt3leo:s] Asset slgt3leo/slgt3leo_hi.yft uses 18.0 MiB of virtual memory.
+[           resources] Started resource slgt3leo (4 warnings)
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe+hi.ytd uses 128.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[resources:tahoe:stre] Asset tahoe/unmarkedhoe.ytd uses 138.0 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
+[           resources] Started resource tahoe (2 warnings)
+[resources:SLBK11_Mis] Warning: could not find client_script `stream/main.lua` (defined in __resource.lua:5)
+[           resources] Started resource SLBK11_MissionRow (1 warning)
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_target
+[           resources] Started resource ox_target
+[    c-scripting-core] Creating script environments for pickle_consumables-1.0.3
+[resources:pickle_con] Warning: could not find shared_script `modules/**/shared.lua` (defined in fxmanifest.lua:17)
+[           resources] Started resource pickle_consumables-1.0.3 (1 warning)
+[           resources] Started resource nh-context
+[    c-scripting-core] Creating script environments for angelicxs-CivilianJobs
+[           resources] Started resource angelicxs-CivilianJobs
+[    c-scripting-core] Creating script environments for zerio-jobcenter
+[           resources] Started resource zerio-jobcenter
+[           resources] Started resource banner_anim
+[                 cmd] No such config file: @vMenu/config/permissions.cfg
+[ citizen-server-main] Warning: The players.json endpoint has been modified to no longer return the player identifiers without authentication.
+[ citizen-server-main] To learn more about this change read our announcement at https://aka.cfx.re/players-json-privacy
+[      script:oxmysql] [11.8.3-MariaDB] Database server connection established!
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [WARNING] Ignoring job grades for "taxi" due to missing job
+[  script:es_extended] [INFO] ESX Legacy 1.13.2 initialized!
+[ citizen-server-impl]         fff                          
+[ citizen-server-impl]   cccc ff   xx  xx     rr rr    eee  
+[ citizen-server-impl] cc     ffff   xx       rrr  r ee   e 
+[ citizen-server-impl] cc     ff     xx   ... rr     eeeee  
+[ citizen-server-impl]  ccccc ff   xx  xx ... rr      eeeee 
+[ citizen-server-impl]                                      
+[ citizen-server-impl] Authenticated with cfx.re Nucleus: https://srjefff-5jgzkz.users.cfx.re/
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] server thread hitch warning: timer interval of 234 milliseconds
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Player "Juan Perino" has connected to the server. ID: 1
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             TXADMIN║ txaReportResources 
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ ensure "ox_inventory"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 4112 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+║             TXADMIN║ txaReportResources 
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+║             SrJefff║ ensure "ox_inventory"
+[           resources] Stopping resource ox_inventory
+║             TXADMIN║ txaReportResources 
+[    c-scripting-core] Creating script environments for ox_inventory
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 244 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+║             SrJefff║ ensure "ox_inventory"
+[           resources] Stopping resource ox_inventory
+[    c-scripting-core] Creating script environments for ox_inventory
+║             TXADMIN║ txaReportResources 
+[           resources] Started resource ox_inventory
+[ citizen-server-impl] server thread hitch warning: timer interval of 269 milliseconds
+[ script:ox_inventory] [ox_inventory] [INFO] Database contains 33 items.
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ script:ox_inventory] [ox_inventory] [INFO] Inventory has loaded 261 items
+║             SrJefff║ ensure "angelicxs-CivilianJobs"
+║             TXADMIN║ txaReportResources 
+[           resources] Stopping resource angelicxs-CivilianJobs
+[    c-scripting-core] Creating script environments for angelicxs-CivilianJobs
+[           resources] Started resource angelicxs-CivilianJobs
+[ citizen-server-impl] server thread hitch warning: timer interval of 249 milliseconds
+[      script:monitor] [txAdmin] Sending resources list to txAdmin.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved 1 player over 0.0 ms
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[  script:es_extended] [INFO] Saved player "Juan Perino"
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.
+[ citizen-server-impl] Server list query returned an error: System.Net.Sockets.SocketException: Connection reset by peer <- System.IO.IOException: Unable to read data from the transport connection: Connection reset by peer. <- System.Net.Http.HttpRequestException: The SSL connection could not be established, see inner exception.

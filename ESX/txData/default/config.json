@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "general": {
+    "serverName": "VK Bolivia"
+  },
+  "server": {
+    "dataPath": "C:/Users/jbord/Desktop/Fivem servers/ESX TEST NUEVO/ESX/"
+  }
+}

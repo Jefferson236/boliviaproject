@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RLO 3.0 HUD OFFICIAL RELEASE</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="">
+    <link rel="stylesheet" type="text/css" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="grid.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script type="text/javascript" src="main.js"></script>
+</head>
+<body>
+    <div id="ui" style="display: none;">
+        <div class="playerStats">
+            <div class="header"></div>
+            <div class="stat" id="id">
+                <div class="iconid"><img src="img/person.png"></div><span>ID wird geladen</span>
+            </div>
+
+            <div class="stat" id="money">
+                <div class="icon"><img src="img/wallet.png"></div><span>Bargeld wird geladen</span>
+            </div>
+            <div class="stat" id="job">
+                <div class="icon"><img src="img/jobs/unemployed.png"></div><span>Beruf wird geladen</span>
+            </div>
+
+            <div class="status">
+                <div class="stat" id="hungerRLO">
+                    <div class="vert-stat" id="hunger">
+                        <div class="bg" style="background: linear-gradient(to right, #b6b6b6, #d5d5d5);"></div>
+                    </div>
+                    <div class="icon-hunger"><img src="img/hunger.png"></div>
+                </div>
+                <div class="stat" id="waterRLO">
+                    <div class="vert-stat" id="water">
+                        <div class="bg" style="background: linear-gradient(to right, #545ecf, #cc6ed9);"></div>
+                    </div>
+                    <div class="icon-water"><img src="img/water.png"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

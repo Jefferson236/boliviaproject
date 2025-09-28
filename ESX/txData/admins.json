@@ -1,0 +1,38 @@
+[
+  {
+    "$schema": 1,
+    "name": "SrJefff",
+    "master": true,
+    "password_hash": "$2a$11$/7YEAt5HaEnsTcZiPaofEObcpyDTt6Jn89x0TlE6J.j/SfIGnWLBO",
+    "providers": {
+      "citizenfx": {
+        "id": "SrJefff",
+        "identifier": "fivem:17410469",
+        "data": {}
+      },
+      "discord": {
+        "id": "844325932025774151",
+        "identifier": "discord:844325932025774151",
+        "data": {}
+      }
+    },
+    "permissions": []
+  },
+  {
+    "$schema": 1,
+    "name": "mili",
+    "master": false,
+    "password_hash": "$2a$11$T0pxbM.95fhdZuzr7mxcIePyQPAWV3PnlZmBOG4/gSN2E7kq1hGi6",
+    "password_temporary": true,
+    "providers": {
+      "discord": {
+        "id": "546177562674462725",
+        "identifier": "discord:546177562674462725",
+        "data": {}
+      }
+    },
+    "permissions": [
+      "all_permissions"
+    ]
+  }
+]

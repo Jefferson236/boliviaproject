@@ -1,0 +1,61 @@
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 5:46:42 PM
+================================================================
+================================================================
+======== Log Rotated - 9/13/2025, 5:46:46 PM                    
+================================================================
+[5:47:14 PM] txAdmin: Logger started
+[5:50:26 PM] [yq8WP#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, fivem:17410469, license2:1919…81e5]
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 5:52:53 PM
+================================================================
+[5:53:02 PM] txAdmin: Logger started
+[5:53:37 PM] [QjbPm#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, fivem:17410469, license2:1919…81e5]
+[5:55:09 PM] [QjbPm#1] SrJeff: said "/TriggerEvent('esx:getSharedObject', function(ESX)  local pd = ESX.GetPlayerData()  if pd and pd.job then    print('Job name: ' .. tostring(pd.job.name) .. ' | label: ' .. tostring(pd.job.label) .. ' | grade: ' .. tostring(pd.job.grade or 'nil'))  else    print('No job cargado en ESX.GetPlayerData()')  endend)"
+[5:56:06 PM] [QjbPm#1] SrJeff: said "/TriggerEvent('esx:getSharedObject', function(ESX)  local pd = ESX.GetPlayerData()  if pd and pd.job then    print('Job name: ' .. tostring(pd.job.name) .. ' | label: ' .. tostring(pd.job.label) .. ' | grade: ' .. tostring(pd.job.grade or 'nil'))  else    print('No job cargado en ESX.GetPlayerData()')  endend)"
+[5:56:24 PM] [QjbPm#1] SrJeff: said "/TriggerEvent('esx:getSharedObject', function(ESX)  local pd = ESX.GetPlayerData()  if pd and pd.job then    print('Job name: ' .. tostring(pd.job.name) .. ' | label: ' .. tostring(pd.job.label) .. ' | grade: ' .. tostring(pd.job.grade or 'nil'))  else    print('No job cargado en ESX.GetPlayerData()')  endend)"
+[5:57:37 PM] [QjbPm#1] SrJeff: said "/TriggerEvent('esx:getSharedObject', function(ESX)  local pd = ESX.GetPlayerData()  if pd and pd.job then    print('Job name: ' .. tostring(pd.job.name) .. ' | label: ' .. tostring(pd.job.label) .. ' | grade: ' .. tostring(pd.job.grade or 'nil'))  else    print('No job cargado en ESX.GetPlayerData()')  endend)"
+[5:58:28 PM] [QjbPm#1] SrJeff: said "/TriggerEvent('esx:getSharedObject', function(ESX)"
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 6:01:43 PM
+================================================================
+[6:01:51 PM] txAdmin: Logger started
+[6:02:24 PM] [xNTKa#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, fivem:17410469, license2:1919…81e5]
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 6:06:26 PM
+================================================================
+[6:06:34 PM] txAdmin: Logger started
+[6:07:11 PM] [6LkHY#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, fivem:17410469, license2:1919…81e5]
+[6:09:49 PM] [6LkHY#1] SrJeff: disconnected (Exiting)
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 10:43:38 PM
+================================================================
+[10:44:09 PM] txAdmin: Logger started
+[10:45:06 PM] [eARbi#1] Mili: joined with identifiers [license:09d7…94aa, xbl:2535…3077, live:8444…9606, discord:5461…2725, license2:09d7…94aa]
+[10:46:48 PM] [eARbi#2] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, discord:8443…4151, fivem:17410469, license2:1919…81e5]
+[10:49:56 PM] [eARbi#2] SrJeff: died from suicide
+[10:50:13 PM] [eARbi#2] SrJeff: disconnected (Exiting)
+[10:51:09 PM] [eARbi#3] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, discord:8443…4151, fivem:17410469, license2:1919…81e5]
+[10:52:09 PM] [eARbi#3] SrJeff: said "/giveaccountmoney3 money 10000"
+[10:53:16 PM] [eARbi#3] SrJeff: said "/tpmenu"
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 11:31:33 PM
+================================================================
+[11:31:37 PM] txAdmin: Logger started
+[11:31:49 PM] [JbjJn#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, discord:8443…4151, fivem:17410469, license2:1919…81e5]
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 11:33:19 PM
+================================================================
+[11:33:23 PM] txAdmin: Logger started
+[11:33:53 PM] [nM6K9#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, discord:8443…4151, fivem:17410469, license2:1919…81e5]
+[11:35:35 PM] [nM6K9#2] Mili: joined with identifiers [license:09d7…94aa, xbl:2535…3077, live:8444…9606, discord:5461…2725, license2:09d7…94aa]
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 11:37:27 PM
+================================================================
+[11:37:32 PM] txAdmin: Logger started
+[11:38:05 PM] [EzCWg#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, discord:8443…4151, fivem:17410469, license2:1919…81e5]
+================================================================
+======== txAdmin v8.0.1 atop fxserver 17000 Starting - 9/13/2025, 11:44:24 PM
+================================================================
+[11:44:30 PM] txAdmin: Logger started
+[11:45:03 PM] [9UCY3#1] SrJeff: joined with identifiers [steam:1100…072a, license:1919…81e5, xbl:2535…5304, live:9851…1395, discord:8443…4151, fivem:17410469, license2:1919…81e5]
